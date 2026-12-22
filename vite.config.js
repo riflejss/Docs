@@ -1,15 +1,10 @@
-{
-  "name": "riflejs-docs",
-  "private": true,
-  "version": "0.1.0",
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build"
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+
+export default defineConfig({
+  plugins: [react()],
+  base: '/Docs/',
+  build: {
+    outDir: 'dist',
   },
-  "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.1",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "vite": "^5.4.0"
-  }
-}
+});
