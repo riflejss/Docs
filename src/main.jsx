@@ -188,12 +188,31 @@ function CodeTabs({ tsxCode, jsxCode }) {
 function DocsApp() {
   return (
     <div style={{ minHeight: '100vh', background: '#f4f7f1', color: '#1e2d22', fontFamily: 'system-ui, -apple-system, sans-serif', lineHeight: 1.65 }}>
-      <header style={{ background: '#2f5d3a', color: '#ffffff', padding: '2.5rem 1.5rem', textAlign: 'center' }}>
+          <header style={{ background: '#2f5d3a', color: '#ffffff', padding: '2.5rem 1.5rem', textAlign: 'center', position: 'relative' }}>
+        <a
+          href="/"
+          style={{
+            position: 'absolute',
+            top: '1.25rem',
+            left: '1.25rem',
+            background: 'rgba(255, 255, 255, 0.16)',
+            color: '#ffffff',
+            border: '1px solid rgba(255, 255, 255, 0.35)',
+            padding: '6px 14px',
+            borderRadius: '999px',
+            textDecoration: 'none',
+            fontWeight: 600,
+            fontSize: '13px',
+          }}
+        >
+          ← Back to RifleJS
+        </a>
         <h1 style={{ margin: '0 0 0.5rem', fontSize: '2.2rem' }}>RifleJS Documentation</h1>
         <p style={{ margin: '0 auto', maxWidth: '600px', opacity: 0.9 }}>
           Everything you need to drop PeerJS-style WebRTC connections into your React TSX or JSX app.
         </p>
       </header>
+
 
       <main style={{ maxWidth: '820px', margin: '0 auto', padding: '2rem 1.25rem 4rem' }}>
         <section style={{ background: '#ffffff', border: '1px solid #d5e0cc', borderRadius: '16px', padding: '1.5rem', marginBottom: '1.5rem' }}>
