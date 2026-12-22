@@ -227,12 +227,24 @@ function DocsApp() {
           </ul>
         </section>
 
-        <section style={{ background: '#ffffff', border: '1px solid #d5e0cc', borderRadius: '16px', padding: '1.5rem', marginBottom: '1.5rem' }}>
+              <section style={{ background: '#ffffff', border: '1px solid #d5e0cc', borderRadius: '16px', padding: '1.5rem', marginBottom: '1.5rem' }}>
           <h2 style={{ marginTop: 0, color: '#2f5d3a' }}>2. Installation</h2>
+          <p style={{ marginBottom: '0.5rem' }}>
+            <strong>Option A — Add directly to your <code>package.json</code>:</strong>
+          </p>
+          <pre style={{ background: '#1e2d22', color: '#eef3e8', padding: '12px 16px', borderRadius: '10px', overflowX: 'auto', marginBottom: '1rem' }}>
+            <code>{`"dependencies": {
+  "riflejs": "github:riflejss/riflejss.github.io"
+}`}</code>
+          </pre>
+          <p style={{ marginBottom: '0.5rem' }}>
+            <strong>Option B — Install via terminal:</strong>
+          </p>
           <pre style={{ background: '#1e2d22', color: '#eef3e8', padding: '12px 16px', borderRadius: '10px', overflowX: 'auto' }}>
             <code>npm install github:riflejss/riflejss.github.io</code>
           </pre>
         </section>
+
 
         <section style={{ background: '#ffffff', border: '1px solid #d5e0cc', borderRadius: '16px', padding: '1.5rem', marginBottom: '1.5rem' }}>
           <h2 style={{ marginTop: 0, color: '#2f5d3a' }}>3. Quick Start: Drop-In Component (TSX &amp; JSX)</h2>
